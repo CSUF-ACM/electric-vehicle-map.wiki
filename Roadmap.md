@@ -1,4 +1,8 @@
 # Fall 2019 Roadmap
+### what is roadmap?
+road map is main features and critical issues to be addressed in order to deliver non-trivial, effective project.
+- Note feature requirements may change as development proceeds. Thus, lists below is initial draft development plan.
+
 ## Legend of annotations:
 
  |Mark  |  Description|
