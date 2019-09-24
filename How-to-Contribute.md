@@ -18,7 +18,7 @@ Clone your forked repository by running the command:
 where <USER_NAME> is replaced with your GitHub username
 
 Configure your git repository to have access to the official repository by running:  
-`git remote add upstream https://github.com/Scout2012/keepsafe.git`  
+`git remote add upstream https://github.com/CSUF-ACM/electric-vehicle-map.git`  
 In this command we created an alias, named 'upstream', to the official repository. 
 
 If you ever need to sync your forked repository with the official repository, run the commands:
