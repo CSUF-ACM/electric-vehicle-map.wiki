@@ -1,6 +1,3 @@
-## Roadmap
-This project has a Roadmap which defines high level features to be addressed in semester  time frame.
-
 ## Milestones 
 Each iteration of project development will be one month basis.Schedule will follow milestone.We consider a Friday to the next Thursday as a week since routine meetup will be on Friday bi-weekly.
 
@@ -22,3 +19,5 @@ work is done in weekly segments:
 *Final Week preparation (week before)
    * create release branch
    * Finish release document
+## Roadmap
+This project has a [roadmap](https://github.com/CSUF-ACM/electric-vehicle-map/wiki/Roadmap) which defines high level features to be addressed in semester  time frame.
