@@ -12,13 +12,10 @@ Best way to understand how EV Map works or to debug an issue, you'll want to get
 - [NVM](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/)
 - npm
 
-details about run the project refer to [ReadMe](https://github.com/CSUF-ACM/electric-vehicle-map)
+details about run the project refer to [ReadMe](https://github.com/CSUF-ACM/electric-vehicle-map) and [githubGuide](https://guides.github.com/activities/forking/)
 
 ### 1.Setting Up Your Git Repository
 First, [fork](https://help.github.com/en/articles/fork-a-repo) the `CSUF-ACM/electric-vehicle-map` repository. You can fork using [this link](https://github.com/CSUF-ACM/electric-vehicle-map/fork). 
-
-### 1.Setting Up Your Git Repository
-First, [fork](https://help.github.com/en/articles/fork-a-repo) the EV Map repository. You can fork using [this link](https://github.com/SSUF-ACM/electric-vehicle-map/fork). 
 
 ### 2.Clone your forked repository by running the command:  
 running the command:  
