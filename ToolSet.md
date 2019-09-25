@@ -8,6 +8,6 @@ This project is built by combining both Backend and Frontend. Here's a list of t
 - [NVM](https://github.com/nvm-sh/nvm)
 
 ### Test
-[Jest](https://jestjs.io/)
+- [Jest](https://jestjs.io/)
 
 ## Resources
