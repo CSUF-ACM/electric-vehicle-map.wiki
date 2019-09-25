@@ -19,8 +19,7 @@ First, [fork](https://help.github.com/en/articles/fork-a-repo) the `CSUF-ACM/ele
 
 ### 2.Clone your forked repository by running the command:  
 running the command:  
-`https://github.com/CSUF-ACM/electric-vehicle-map.git`   
-where <USER_NAME> is replaced with your GitHub username
+git clone `https://github.com/CSUF-ACM/electric-vehicle-map.git`   
 
 ### 3.Configure your git repository to have access to the official repository by running:  
 `git remote add upstream https://github.com/CSUF-ACM/electric-vehicle-map.git`  
