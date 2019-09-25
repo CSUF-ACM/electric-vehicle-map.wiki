@@ -1,6 +1,6 @@
 #### Overview
 * [What is EV Map?](https://github.com/CSUF-ACM/electric-vehicle-map/wiki)
-* [Toolchain](https://github.com/CSUF-ACM/electric-vehicle-map/wiki/Toolchain)
+* [ToolSet](https://github.com/CSUF-ACM/electric-vehicle-map/wiki/Toolchain)
 
 #### Project Management
 * [Development Process](https://github.com/CSUF-ACM/electric-vehicle-map/wiki/Development-Process)
